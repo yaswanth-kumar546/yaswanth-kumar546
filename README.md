@@ -30,8 +30,4 @@ I'm a Computer Science graduate from JNTUK who builds with Python and AI: **mach
 
 <img src="./toolkit.svg" width="100%" alt="Machine learning: PyTorch, TensorFlow, scikit-learn; Data: Pandas, NumPy, Matplotlib, Seaborn, SQLite; Apps: Python, Django, Flask, React, HTML, CSS; AI tools: ChatGPT, Claude, Copilot, Gemini, Antigravity; Platform: Git, Google Cloud" />
 
-## GitHub activity
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=yaswanth-kumar546&bg_color=161B3A&color=FFF6E6&line=FF8A5B&point=FFD166&hide_border=true&radius=16" width="100%" alt="GitHub activity graph" />
-
 <p align="center"><b>Hiring, or building something with AI?</b> <a href="mailto:yaswanthkumaryejarla@gmail.com">Email me</a> and let's talk.</p>

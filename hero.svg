@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 392" role="img" aria-labelledby="a b">
+<title id="a">Yejarla Yaswanth Kumar, Python and machine learning developer</title>
+<desc id="b">The sentence "I teach machines to read and see" split into tokens, with animated attention arcs linking the words.</desc>
+<style>
+.n{font:800 54px 'Segoe UI',Roboto,Helvetica,Arial,sans-serif;fill:#FFF6E6;letter-spacing:-1px}
+.r{font:500 25px 'Segoe UI',Roboto,Helvetica,Arial,sans-serif;fill:#B9C3E6}
+.t{font:600 27px ui-monospace,SFMono-Regular,Menlo,Consolas,'Roboto Mono','DejaVu Sans Mono',monospace;fill:#161B3A}
+.h{opacity:0}.h0{opacity:1}
+@media (prefers-reduced-motion:no-preference){
+.h{animation:f 12s infinite both}
+.h path:not(.u){stroke-dasharray:1 1.2;animation:d 12s infinite both}
+.h1,.h1 path:not(.u){animation-delay:4s}.h2,.h2 path:not(.u){animation-delay:8s}
+}
+@keyframes f{0%{opacity:0}2%,30%{opacity:1}33.3%,100%{opacity:0}}
+@keyframes d{0%{stroke-dashoffset:1.1}11%,100%{stroke-dashoffset:0}}
+</style>
+<rect width="800" height="392" rx="18" fill="#161B3A"/>
+<text class="n" x="64" y="84" textLength="671" lengthAdjust="spacingAndGlyphs">Yejarla Yaswanth Kumar</text>
+<text class="r" x="66" y="126">Python and machine learning developer</text>
+<g class="h h0" stroke="#FF8A5B" fill="none" stroke-linecap="round"><path pathLength="1" d="M314.4 301C314.4 185.7 86.5 185.7 86.5 301" stroke-width="2.5" opacity="0.49"/><path pathLength="1" d="M314.4 301C314.4 212.4 172.1 212.4 172.1 301" stroke-width="7.1" opacity="0.88"/><path pathLength="1" d="M314.4 301C314.4 193.3 518.0 193.3 518.0 301" stroke-width="5.7" opacity="0.76"/><path pathLength="1" d="M314.4 301C314.4 137.3 697.3 137.3 697.3 301" stroke-width="5.7" opacity="0.76"/><path class="u" d="M241.6 365H387.2" stroke-width="5"/></g>
+<g class="h h1" stroke="#8BD3C7" fill="none" stroke-linecap="round"><path pathLength="1" d="M518.0 301C518.0 148.9 172.1 148.9 172.1 301" stroke-width="4.3" opacity="0.64"/><path pathLength="1" d="M518.0 301C518.0 193.3 314.4 193.3 314.4 301" stroke-width="7.8" opacity="0.94"/><path pathLength="1" d="M518.0 301C518.0 230.1 432.4 230.1 432.4 301" stroke-width="3.6" opacity="0.58"/><path pathLength="1" d="M518.0 301C518.0 200.9 697.3 200.9 697.3 301" stroke-width="5.0" opacity="0.70"/><path class="u" d="M477.6 365H558.4" stroke-width="5"/></g>
+<g class="h h2" stroke="#D3B8F5" fill="none" stroke-linecap="round"><path pathLength="1" d="M697.3 301C697.3 116.4 172.1 116.4 172.1 301" stroke-width="3.9" opacity="0.61"/><path pathLength="1" d="M697.3 301C697.3 137.3 314.4 137.3 314.4 301" stroke-width="7.5" opacity="0.91"/><path pathLength="1" d="M697.3 301C697.3 200.9 518.0 200.9 518.0 301" stroke-width="5.7" opacity="0.76"/><path pathLength="1" d="M697.3 301C697.3 230.1 611.7 230.1 611.7 301" stroke-width="2.5" opacity="0.49"/><path class="u" d="M665.0 365H729.6" stroke-width="5"/></g>
+<rect x="64.4" y="306" width="44.2" height="48" rx="7" fill="#9AD1F5"/><text class="t" x="78.4" y="339" textLength="16.2" lengthAdjust="spacingAndGlyphs">I</text>
+<rect x="117.6" y="306" width="109.0" height="48" rx="7" fill="#FFD166"/><text class="t" x="131.6" y="339" textLength="81.0" lengthAdjust="spacingAndGlyphs">teach</text>
+<rect x="235.6" y="306" width="157.6" height="48" rx="7" fill="#FF8A5B"/><text class="t" x="249.6" y="339" textLength="129.6" lengthAdjust="spacingAndGlyphs">machines</text>
+<rect x="402.2" y="306" width="60.4" height="48" rx="7" fill="#9AD1F5"/><text class="t" x="416.2" y="339" textLength="32.4" lengthAdjust="spacingAndGlyphs">to</text>
+<rect x="471.6" y="306" width="92.8" height="48" rx="7" fill="#8BD3C7"/><text class="t" x="485.6" y="339" textLength="64.8" lengthAdjust="spacingAndGlyphs">read</text>
+<rect x="573.4" y="306" width="76.6" height="48" rx="7" fill="#9AD1F5"/><text class="t" x="587.4" y="339" textLength="48.6" lengthAdjust="spacingAndGlyphs">and</text>
+<rect x="659.0" y="306" width="76.6" height="48" rx="7" fill="#D3B8F5"/><text class="t" x="673.0" y="339" textLength="48.6" lengthAdjust="spacingAndGlyphs">see</text>
+</svg>
