@@ -10,7 +10,7 @@
 - # Hi, I'm Yaswanth 👋
 - 🎓 Recently graduated Computer Science Engineering student (JNTUK) with a CGPA of 7.4/10.
 - 💻 Experienced Python Developer Intern at **Skill Dzire** and **CodTech IT Solutions**.
-- 🚀 Passionate about **AI/ML, NLP, Deep Learning, and Healthcare Analytics**.
+- 🚀 Passionate about **AI/ML, NLP, Deep Learning, and **.
 - 📂 Check out my beginner-friendly repo: [Basic Python Programs](https://github.com/yaswanth-kumar546/Basic-Python-Programs).
 - 🤝 I enjoy teamwork, collaboration, and building scalable systems with real-world impact.
 - 📚 AI Tech Content Creator
@@ -128,5 +128,4 @@
 <div align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212744287-14f66c13-5458-40dc-9244-8ff533fc8f4a.gif" alt="Bottom Line" width="100%" />
 </div>
-
 
